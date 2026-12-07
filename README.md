@@ -1,16 +1,26 @@
-## Hi there 👋
 
-<!--
-**krishnameera-m/krishnameera-m** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Krishna Meera! 👋
 
-Here are some ideas to get you started:
+### Aspiring Data Analyst | Data Science Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+I'm pursuing an Integrated M.Sc. in Computer Science (Data Science) at Mother Teresa Women's University.
+
+I'm interested in Data Analytics, Data Science, and Machine Learning.
+
+### 🎯 Career Interests
+- Data Analytics
+- Data Science
+- Machine Learning
+
+### 📚 Currently Learning
+- Python
+- Data Analysis
+- Machine Learning
+
+### 🚀 Current Project
+Cloud Resource Usage Analytics and Resource Demand Prediction
+
+### 📫 Connect With Me
+- GitHub: https://github.com/krishnameera-m
