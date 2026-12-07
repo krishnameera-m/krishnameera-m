@@ -89,3 +89,22 @@ Analyzing cloud virtual machine resource usage patterns and developing machine l
 
 ---
 
+
+---
+
+## 🎓 Education
+
+**M.Sc. Computer Science (Integrated) – Specialization in Data Science**
+
+Mother Teresa Women's University
+
+Expected Graduation: April 2027
+
+---
+
+## 📜 Training & Certifications
+
+- 30-Days Data Analytics Master Class – NoviTech R&D Private Limited
+
+---
+
