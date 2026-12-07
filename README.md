@@ -55,3 +55,37 @@ Cloud Resource Usage Analytics and Resource Demand Prediction
 - Exploratory Data Analysis (EDA)
 - Data Visualization
 - Machine Learning Model Evaluation
+
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Cloud Resource Usage Analytics and Resource Demand Prediction
+
+**Project Type:** Final Year Project
+
+**Description:**
+
+Analyzing cloud virtual machine resource usage patterns and developing machine learning models to predict CPU and memory demand.
+
+**Technologies Used:**
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+- Jupyter Notebook
+
+**Project Highlights:**
+- Dataset inspection and data quality analysis
+- Data cleaning and preprocessing
+- Exploratory Data Analysis (EDA)
+- CPU and memory usage analysis
+- Machine Learning model development
+- Model performance comparison
+
+**Project Status:** In Progress
+
+---
+
