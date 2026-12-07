@@ -108,3 +108,15 @@ Expected Graduation: April 2027
 
 ---
 
+
+---
+
+## 📫 Connect With Me
+
+- **GitHub:** [Visit My GitHub](https://github.com/krishnameera-m)
+- **LinkedIn:** www.linkedin.com/in/krishna-meera-kkl
+- **Email:** krishnameera531@gmail.com
+
+---
+
+⭐ Thank you for visiting my profile!
